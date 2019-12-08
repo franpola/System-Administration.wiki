@@ -1,5 +1,5 @@
-Open Internet Explorer.
-Click the Tools menu, and then click Internet Options.
+Open Internet Explorer.;
+Click the Tools menu, and then click Internet Options.;
 On the Security tab, click the Custom level button.
 Scroll down the Security Settings list until you see ActiveX controls and plug-ins.
 For Automatic prompting for ActiveX controls, click Enable.
