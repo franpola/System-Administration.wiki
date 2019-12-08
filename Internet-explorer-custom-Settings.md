@@ -1,3 +1,5 @@
+These are the settings that allow you to connect with the checkpoint SSL extender using IE11.
+
 Open Internet Explorer.\
 Click the Tools menu, and then click Internet Options.\
 On the Security tab, click the Custom level button.\
