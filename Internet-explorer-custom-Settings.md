@@ -6,4 +6,4 @@ For Automatic prompting for ActiveX controls, click Enable.\
 Scroll down to Download signed ActiveX controls and click Enable or Prompt.\
 Scroll down to Run ActiveX controls and plug-ins and click Enable or Prompt.\
 Scroll down to Script ActiveX controls marked safe for scripting and click Enable or Prompt.\
-Click OK, and then click OK again.\
+Click OK, and then click OK again.
