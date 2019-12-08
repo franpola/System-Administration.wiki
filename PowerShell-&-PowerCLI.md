@@ -1,4 +1,4 @@
- Check the PSModulePath Environment variable on a system: `$Env:PSModulePath`
+ Check the PSModulePath Environment variable on a system: `$Env:PSModulePath`\
  Check the Powershell version: `$PSVersionTable.PSVersion`
  Update Powershell on a Win2012R2 Server:\
              Download  and install Win8.1AndW2K12R2-KB3191564-x64.msu\
