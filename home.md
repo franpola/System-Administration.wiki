@@ -53,7 +53,7 @@ UTIC
 Hola,
 
 La solicitud de impresion a color debe estar autorizada por secretaria general.   
-Puede usar el siguiente formulario de solicitud genérico a tales efectos. 
+Puede usar el siguiente formulario de solicitud genérico a tales efectos.  
 https://sau.isciii.es/front/knowbaseitem.form.php?id=45  
 Un saludo  
 UTIC
