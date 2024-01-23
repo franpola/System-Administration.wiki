@@ -59,3 +59,18 @@ Un saludo
 UTIC
 </details>
 
+## Incidencias
+
+<details><summary>Plantilla 1 - FortiToken</summary>
+<br>
+
+Hola,
+
+Le acabamos de enviar un nuevo token a su correo.   
+Por favor, ábralo y escanee el código QR que verá con la aplicación del movil Fortitoken.  
+Vuelva a probar a conectarse con el Forticlient.  
+Un saludo  
+UTIC
+</details>
+
+ 
