@@ -32,7 +32,7 @@ UTIC
 </details>
 
 
-<details><summary>Plantilla 1 - Solicitud renovación rechazada</summary>
+<details><summary>Plantilla 3 - Solicitud renovación rechazada</summary>
 <br>
 
 Hola,
@@ -47,3 +47,15 @@ El procedimiento para solicitar la renovación de una cuenta de usuario del ISCI
 Saludos 
 UTIC
 </details>
+
+<details><summary>Plantilla 4 - Solicitud de impresion a color Rechazada</summary>
+<br>
+Hola,
+
+La solicitud de impresion a color debe estar autorizada por secretaria general.   
+Puede usar el siguiente formulario de solicitud genérico a tales efectos. 
+https://sau.isciii.es/front/knowbaseitem.form.php?id=45  
+Un saludo  
+UTIC
+</details>
+
